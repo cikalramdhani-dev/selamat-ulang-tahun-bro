@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" role="img" aria-label="Tulip kecil">
+ <path d="M60 126V65" stroke="#398f7a" stroke-width="7" stroke-linecap="round"/>
+ <path d="M57 105C38 86 22 88 15 96c12 22 26 30 45 29M64 99c15-20 31-25 41-17-7 23-20 35-43 39" fill="#6fc0a4" stroke="#328b74" stroke-width="3" stroke-linejoin="round"/>
+ <path d="M36 52c-9-20-4-39 10-47 8 8 12 17 13 29C62 20 69 10 79 4c15 16 14 36 5 51-6 10-15 16-25 17-10-2-18-9-23-20Z" fill="#f58eaa" stroke="#df6d91" stroke-width="3" stroke-linejoin="round"/>
+ <path d="M47 13c-5 14-4 29 6 42" fill="none" stroke="#ffdce7" stroke-width="4" stroke-linecap="round"/>
+</svg>

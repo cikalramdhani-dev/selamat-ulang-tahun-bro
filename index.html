@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eaf5ff">
+  <meta name="description" content="Sebuah kejutan kecil berisi ucapan hangat dan buket tulip untuk orang tersayang.">
+  <title>Kejutan Kecil untukmu</title>
+  <link rel="icon" href="assets/tulip-sprig.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="sky-decor sky-decor-one" aria-hidden="true"></div>
+  <div class="sky-decor sky-decor-two" aria-hidden="true"></div>
+  <div class="petal-layer" id="petal-layer" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#atas" aria-label="Tulip Notes, ke atas">
+      <img src="assets/tulip-sprig.svg" alt="" width="32" height="38">
+      <span>tulip <b>notes</b></span>
+    </a>
+    <span class="top-note"><span class="top-note-dot" aria-hidden="true"></span> dibuat dengan sepenuh hati</span>
+  </header>
+
+  <main id="atas">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>UNTUK SESEORANG YANG ISTIMEWA</p>
+        <h1 id="hero-title">Hari ini terasa lebih <em>biru dan berbunga.</em></h1>
+        <p class="hero-intro">Ada kejutan kecil yang sudah lama ingin kuberikan. Semoga bisa membuat harimu sedikit lebih indah.</p>
+        <p class="recipient">Dengan hangat, untuk <strong id="recipient-preview">orang tersayang</strong></p>
+        <button class="open-button" id="open-surprise" type="button" aria-expanded="false" aria-haspopup="dialog">
+          <span>Buka kejutanmu</span>
+          <span class="button-arrow" aria-hidden="true">↗</span>
+        </button>
+        <p class="button-hint">tekan tombolnya pelan-pelan <span aria-hidden="true">♡</span></p>
+      </div>
+
+      <div class="hero-art-wrap">
+        <div class="art-halo" aria-hidden="true"></div>
+        <span class="art-spark spark-one" aria-hidden="true">✦</span>
+        <span class="art-spark spark-two" aria-hidden="true">✧</span>
+        <figure class="bouquet-card">
+          <img class="bouquet" src="assets/tulip-bouquet.svg" alt="Buket tulip warna merah muda, coral, kuning, dan putih yang dibungkus kertas biru">
+          <figcaption><span>seikat kecil bahagia</span><span class="caption-heart" aria-hidden="true">♡</span></figcaption>
+        </figure>
+        <div class="floating-note"><span class="note-flower" aria-hidden="true">✿</span><span>untukmu,<br><b>dari hati</b></span></div>
+      </div>
+    </section>
+
+    <section class="surprise-section" id="kejutan" role="dialog" aria-modal="true" aria-label="Kejutan untukmu" hidden>
+      <div class="surprise-dialog">
+        <button class="close-surprise" id="close-surprise" type="button" aria-label="Tutup kejutan">×</button>
+        <div class="section-divider" aria-hidden="true"><span></span><i>✿</i><span></span></div>
+
+        <div class="surprise-menu" id="surprise-menu">
+          <div class="menu-heading">
+            <span class="menu-kicker">CHOOSE YOUR SURPRISE</span>
+            <h2 id="menu-title">Pilih kejutanmu <span aria-hidden="true">♡</span></h2>
+            <p>Ada empat kejutan kecil. Pilih yang paling membuatmu penasaran.</p>
+          </div>
+          <div class="choice-grid" role="group" aria-label="Pilihan kejutan">
+            <button class="surprise-choice" type="button" data-surprise-option="journey">
+              <span class="choice-icon" aria-hidden="true">✧</span>
+              <span class="choice-name">Journey</span>
+              <span class="choice-description">Cerita kecil tentang sebuah perjalanan</span>
+            </button>
+            <button class="surprise-choice" type="button" data-surprise-option="moment">
+              <span class="choice-icon" aria-hidden="true">◷</span>
+              <span class="choice-name">Moment</span>
+              <span class="choice-description">Satu momen untuk dinikmati hari ini</span>
+            </button>
+            <button class="surprise-choice" type="button" data-surprise-option="playful">
+              <span class="choice-icon" aria-hidden="true">♫</span>
+              <span class="choice-name">Playful</span>
+              <span class="choice-description">Permainan mini dengan hadiah manis</span>
+            </button>
+            <button class="surprise-choice" type="button" data-surprise-option="gift">
+              <span class="choice-icon" aria-hidden="true">🎁</span>
+              <span class="choice-name">Gift</span>
+              <span class="choice-description">Buka hadiah dan pesan spesialmu</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="surprise-detail" id="detail-journey" data-detail="journey" hidden>
+          <div class="detail-topline"><button class="back-to-menu" type="button" data-back>← Kembali ke pilihan</button><span class="detail-kicker">JOURNEY</span></div>
+          <article class="letter-card detail-card">
+            <div class="letter-top"><span class="letter-stamp" aria-hidden="true">✧</span><span class="letter-label">SEBUAH PERJALANAN KECIL</span></div>
+            <h2 id="journey-title">Cerita indah tumbuh <em>pelan-pelan.</em></h2>
+            <p class="letter-message">Setiap perjalanan punya hal sederhana yang membuatnya terasa berarti. Ini tiga pengingat kecil untuk hari istimewamu.</p>
+            <ol class="journey-list">
+              <li><span class="journey-number">01</span><span><b>Awal yang manis</b><small>Selalu ada hal baru yang layak disambut dengan senyum.</small></span></li>
+              <li><span class="journey-number">02</span><span><b>Hari-hari berharga</b><small>Momen kecil sering menjadi kenangan yang paling hangat.</small></span></li>
+              <li><span class="journey-number">03</span><span><b>Cerita berlanjut</b><small>Semoga banyak hal baik masih menanti di depan.</small></span></li>
+            </ol>
+          </article>
+        </div>
+
+        <div class="surprise-detail" id="detail-moment" data-detail="moment" hidden>
+          <div class="detail-topline"><button class="back-to-menu" type="button" data-back>← Kembali ke pilihan</button><span class="detail-kicker">MOMENT</span></div>
+          <article class="letter-card detail-card moment-card">
+            <div class="letter-top"><span class="letter-stamp" aria-hidden="true">♡</span><span class="letter-label">BERHENTI SEBENTAR</span></div>
+            <h2 id="moment-title">Hari ini, <em>rayakan dirimu.</em></h2>
+            <p class="letter-message">Tarik napas pelan. Ingat betapa jauh kamu sudah melangkah, semua hal baik yang sudah kamu beri, dan semua kebahagiaan yang pantas kamu terima.</p>
+            <div class="moment-note"><span aria-hidden="true">✿</span><p>Semoga hari ini memberimu alasan baru untuk tersenyum.</p></div>
+          </article>
+        </div>
+
+        <div class="surprise-detail" id="detail-playful" data-detail="playful" hidden>
+          <div class="detail-topline"><button class="back-to-menu" type="button" data-back>← Kembali ke pilihan</button><span class="detail-kicker">PLAYFUL</span></div>
+          <article class="letter-card detail-card playful-card">
+            <div class="letter-top"><span class="letter-stamp" aria-hidden="true">♫</span><span class="letter-label">PERMAINAN MINI</span></div>
+            <h2 id="playful-title">Pilih hadiah kecilmu <em>hari ini.</em></h2>
+            <p class="letter-message">Tidak ada jawaban salah. Pilih satu, lalu lihat pesan rahasianya.</p>
+            <div class="playful-options" role="group" aria-label="Pilih hadiah kecil">
+              <button type="button" data-reply="Semoga harimu dipenuhi banyak senyum dan hal-hal menyenangkan.">Senyum</button>
+              <button type="button" data-reply="Kirim peluk hangat dari jauh. Semoga kamu merasa disayangi.">Peluk</button>
+              <button type="button" data-reply="Kejutan kecil ini milikmu. Semoga kamu suka!">Kejutan</button>
+            </div>
+            <p class="playful-result" id="playful-result" aria-live="polite" hidden></p>
+          </article>
+        </div>
+
+        <div class="surprise-detail" id="detail-gift" data-detail="gift" hidden>
+          <div class="detail-topline"><button class="back-to-menu" type="button" data-back>← Kembali ke pilihan</button><span class="detail-kicker">GIFT</span></div>
+          <div class="surprise-grid gift-grid">
+            <article class="letter-card">
+              <div class="letter-top"><span class="letter-stamp" aria-hidden="true">♡</span><span class="letter-label">HADIAH KECIL UNTUKMU</span></div>
+              <h2 id="gift-title">Selamat ulang tahun,<br><em id="recipient-name">orang tersayang</em>!</h2>
+              <p id="birthday-message" class="letter-message">Semoga hari-harimu dipenuhi hal-hal yang membuatmu tersenyum, orang-orang yang menyayangimu, dan mimpi-mimpi yang satu per satu menjadi nyata. Terima kasih sudah hadir dan membuat dunia terasa lebih hangat.</p>
+              <p class="letter-signoff">Semoga suka, <span aria-hidden="true">♡</span></p>
+              <div class="letter-flower" aria-hidden="true">✿</div>
+            </article>
+            <aside class="video-card" aria-labelledby="video-title">
+              <div class="video-heading">
+                <span class="video-kicker">SEBUAH VIDEO KECIL</span>
+                <h2 id="video-title">Ada pesan spesial<br>menantimu <span aria-hidden="true">♫</span></h2>
+              </div>
+              <div class="video-frame-wrap">
+                <iframe class="tiktok-video" data-src="https://www.tiktok.com/player/v1/7678416057379343637?embed_from=webapp_share&amp;music_info=1&amp;description=1&amp;autoplay=1&amp;muted=1" title="Video kejutan ulang tahun dari TikTok" allow="accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+              </div>
+              <p class="video-caption"><span class="video-dot" aria-hidden="true"></span> video kejutan dari TikTok</p>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>dirangkai dengan <span class="footer-heart" aria-label="cinta">♥</span> dan sedikit kelopak tulip</span>
+    <span>ilustrasi tulip dibuat khusus untuk halaman ini</span>
+  </footer>
+</body>
+</html>
